@@ -1,0 +1,16 @@
+name: 我有建议或想分享实践
+description: 描述使用场景，以及你想改善的地方或已经验证的做法。
+body:
+  - type: markdown
+    attributes:
+      value: 内容会公开。请勿提交客户资料、凭据或未脱敏截图。
+  - type: textarea
+    id: idea
+    attributes:
+      label: 在什么场景下，你有什么建议或实践？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 希望改善什么，或已经观察到什么结果？（选填）
