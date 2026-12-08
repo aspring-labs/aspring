@@ -1,0 +1,17 @@
+name: 我遇到了问题
+description: 反馈试用、文档或官网中遇到的问题。
+body:
+  - type: markdown
+    attributes:
+      value: 内容会公开。请勿提交客户资料、凭据、未脱敏截图或安全漏洞细节。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想完成什么，卡在哪一步？
+      description: 可以用自己的话说明预期和实际结果。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 相关页面、模块或版本（选填）
